@@ -111,7 +111,6 @@ class NotificacaoTarefa(models.Model):
 
 
 class Dashboard(models.Model):
-	# Representação simples como tabela para armazenar os totais por usuário
 	id_usuario = models.OneToOneField(Usuario, primary_key=True, on_delete=models.CASCADE, db_column='id_usuario')
 	total_projetos_ativos = models.IntegerField(default=0)
 	total_tarefas_pendentes = models.IntegerField(default=0)
